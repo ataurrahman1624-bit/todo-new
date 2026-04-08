@@ -1,5 +1,5 @@
 <?php
-    session_start();
+    include './controller/env.php';
     include 'layouts/header.php';
 ?>
 
@@ -30,5 +30,5 @@
 
 <?php
 include 'layouts/footer.php';
-session_unset();
+
 ?>
